@@ -10,8 +10,7 @@
     align-items: center;
     min-height: 100vh;
 
-        background: url(https://wallpapers.com/images/hd/dark-theme-background-81dcsdpd3515z7k3.jpg) no-repeat center;
-        background-size: cover ;
+        background: url(https://wallpapers.com/images/hd/4k-ultra-hd-dark-mountain-highlight-vfihcok1mwjmq9m5.jpg) no-repeat center;
     background-position: center;
     }
 header{
@@ -128,4 +127,5 @@ header{
 .btn:active {
   color: #000;
   font-weight: bold;
+
 }
